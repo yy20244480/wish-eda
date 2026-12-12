@@ -1,0 +1,15 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {createHash}from 'node:crypto';
+import {execFileSync}from 'node:child_process';
+const target=path.resolve('out/tools/playwright');await fs.mkdir(target,{recursive:true});
+const metadata=await (await fetch('https://registry.npmjs.org/playwright-core/latest')).json();
+const data=Buffer.from(await (await fetch(metadata.dist.tarball)).arrayBuffer());
+const digest=createHash('sha512').update(data).digest('base64');
+if(metadata.dist.integrity!=='sha512-'+digest)throw new Error('Browser tool package integrity mismatch');
+const archive=path.resolve('out/tools/playwright.tgz');await fs.writeFile(archive,data);
+execFileSync('tar',['-xf',archive,'--strip-components','1','-C',target],{windowsHide:true});
+await fs.writeFile('out/tools/playwright-provenance.json',JSON.stringify({name:metadata.name,version:metadata.version,integrity:metadata.dist.integrity,source:metadata.dist.tarball},null,2));
+console.log('Installed verified browser tools',metadata.version);
+const browsers=path.resolve('out/tools/browsers');
+execFileSync(process.execPath,[path.join(target,'cli.js'),'install','ffmpeg'],{env:{...process.env,PLAYWRIGHT_BROWSERS_PATH:browsers},stdio:'inherit',windowsHide:true});

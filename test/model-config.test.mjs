@@ -1,0 +1,20 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import { modelSettings } from '../src/model.mjs';
+test('模型配置可切换服务和模型，密钥只取环境变量，支持无密钥本地服务', async t => {
+  const directory = await fs.mkdtemp(path.join(os.tmpdir(), 'wish-model-config-'));
+  t.after(() => fs.rm(directory, { recursive: true, force: true }));
+  const file = path.join(directory, 'model.json');
+  await fs.writeFile(file, JSON.stringify({ base_url: 'https://provider.example/v1', model: 'custom-model', api_key_env: 'CUSTOM_KEY', parameters: { reasoning_effort: 'high' } }));
+  const settings = await modelSettings({ EDA_LLM_CONFIG: file, CUSTOM_KEY: 'secret' });
+  assert.equal(settings.url.href, 'https://provider.example/v1/chat/completions');
+  assert.equal(settings.model, 'custom-model'); assert.equal(settings.key, 'secret');
+  assert.deepEqual(settings.parameters, { reasoning_effort: 'high' });
+  await assert.rejects(modelSettings({ EDA_LLM_CONFIG: file }), /CUSTOM_KEY/);
+  const local = await modelSettings({ EDA_LLM_BASE_URL: 'http://127.0.0.1:11434/v1', EDA_LLM_MODEL: 'local-model' });
+  assert.equal(local.key, undefined);
+  await assert.rejects(modelSettings({ EDA_LLM_BASE_URL: 'http://remote.example/v1', EDA_LLM_MODEL: 'x' }), /HTTPS/);
+});

@@ -1,0 +1,45 @@
+{
+  "recorded_at": "2026-12-06T12:46:33.091Z",
+  "client_version": "4.1.93",
+  "integration_passed": true,
+  "cases": [
+    {
+      "name": "创建原生工程，核对磁盘文件及单板结构",
+      "passed": true
+    },
+    {
+      "name": "源 API 放置与修改后回读，保留 ID 和位置",
+      "passed": true
+    },
+    {
+      "name": "保存落盘与独立重开验证、真实规则检查及截图导出",
+      "passed": true
+    }
+  ],
+  "schematic_check": {
+    "executed": true,
+    "passed": false,
+    "violations": [
+      {
+        "type": "warn",
+        "rule": "CHECKFLOATPIN",
+        "primitives": [
+          {
+            "primitiveId": "f35aaf525d403d09-e4",
+            "sheet": "3fb0b22376e1fe5a",
+            "name": "R_LED.2"
+          },
+          {
+            "primitiveId": "f35aaf525d403d09-e8",
+            "sheet": "3fb0b22376e1fe5a",
+            "name": "R_LED.1"
+          }
+        ]
+      }
+    ]
+  },
+  "circuit_complete": false,
+  "pcb_complete": false,
+  "model_live_tested": false,
+  "note": "真实嘉立创 EDA 接入测试，未接线电阻应报告悬空警告；不是完整业务案例。"
+}

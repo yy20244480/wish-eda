@@ -1,0 +1,10 @@
+{
+  "name": "wish-eda",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "模型驱动的嘉立创 EDA 原生工程生成、增量改版和制造资料验证",
+  "engines": { "node": ">=24" },
+  "license": "MIT",
+  "scripts": { "start":"node src/server.mjs", "test": "node --test", "acceptance":"node scripts/acceptance.mjs", "demo": "node scripts/record-demo.mjs", "setup:model":"node scripts/setup-local-model.mjs" }
+}
