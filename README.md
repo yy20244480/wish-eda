@@ -19,7 +19,7 @@
 
 验收表见 [ACCEPTANCE.md](ACCEPTANCE.md)，当前可提交材料见 [SUBMISSION.md](SUBMISSION.md)。
 
-公开仓库：[yy20244480/wish-eda](https://github.com/yy20244480/wish-eda)。提交包和视频见 [v0.2.0 预览版发布页](https://github.com/yy20244480/wish-eda/releases/tag/v0.2.0)。赛事页面的最终提交仍需在参赛者账号中完成。
+公开仓库：[yy20244480/wish-eda](https://github.com/yy20244480/wish-eda)。提交包和视频见 [v0.2.0 预览版发布页](https://github.com/yy20244480/wish-eda/releases/tag/v0.2.0)。作品已于 2026-12-12 在赛事页面提交，刷新页面后确认状态为“作品审核中”，审核结果尚未公布。
 
 ## 快速开始
 
