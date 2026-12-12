@@ -1,0 +1,73 @@
+{
+  "name": "01-led",
+  "passed": true,
+  "job": {
+    "id": "5a6a37de-df66-423a-836d-f2cc5a0fcb10",
+    "projectId": "board-1796897501806-bf7d65",
+    "status": "passed",
+    "logs": [
+      {
+        "at": "2026-12-10T10:11:44.673Z",
+        "message": "创建原生工程"
+      },
+      {
+        "at": "2026-12-10T10:11:47.841Z",
+        "message": "schematic"
+      },
+      {
+        "at": "2026-12-10T10:11:51.375Z",
+        "message": "schematic-check"
+      },
+      {
+        "at": "2026-12-10T10:11:56.762Z",
+        "message": "pcb"
+      },
+      {
+        "at": "2026-12-10T10:12:00.838Z",
+        "message": "pcb-check"
+      },
+      {
+        "at": "2026-12-10T10:12:02.970Z",
+        "message": "route"
+      },
+      {
+        "at": "2026-12-10T10:12:04.871Z",
+        "message": "route-status"
+      },
+      {
+        "at": "2026-12-10T10:12:05.786Z",
+        "message": "pcb-check"
+      },
+      {
+        "at": "2026-12-10T10:12:08.551Z",
+        "message": "export"
+      }
+    ],
+    "started_at": "2026-12-10T10:11:41.806Z",
+    "result": {
+      "status": "passed",
+      "root": "${WORKSPACE}\\out\\app\\projects\\board-1796897501806-bf7d65",
+      "revision": 1,
+      "revisionDir": "${WORKSPACE}\\out\\app\\projects\\board-1796897501806-bf7d65\\revisions\\0001-1796897503341",
+      "projectFile": "${WORKSPACE}\\out\\app\\projects\\board-1796897501806-bf7d65\\revisions\\0001-1796897503341\\native\\WishEDA led 1796897504673.eprj3",
+      "model_live": true,
+      "engineering": {
+        "supply_v": 5,
+        "assumptions": [
+          "供电容差按 ±5%，电阻容差按 ±1%；未进行瞬态、温升或实物验证。",
+          "器件规格来自 EDA 库及其数据表引用；最终制造前需核对实际购买器件。"
+        ],
+        "resistance_ohm": 750,
+        "max_current_ma": 4.646464646464647,
+        "nominal_current_ma": 3.8666666666666667,
+        "max_resistor_power_w": 0.016030303030303034,
+        "led_vf_range": [
+          1.8,
+          2.4
+        ],
+        "resistor_rating_w": 0.1
+      }
+    },
+    "finished_at": "2026-12-10T10:12:12.872Z"
+  }
+}

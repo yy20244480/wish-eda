@@ -1,0 +1,574 @@
+{
+  "started_at": "2026-12-10T10:11:43.342Z",
+  "revision": 1,
+  "spec": {
+    "kind": "led",
+    "supply_v": 5,
+    "current_ma": 5,
+    "width_mm": 40,
+    "height_mm": 30,
+    "r_top_ohm": 10000,
+    "r_bottom_ohm": 10000,
+    "r_ohm": 1000,
+    "c_nf": 100,
+    "locked": [
+      "width_mm",
+      "height_mm"
+    ]
+  },
+  "model": {
+    "model": "wish-local",
+    "endpoint": "http://127.0.0.1:8087",
+    "request": "做一块5V、最大电流5mA的红色LED指示板，板框40×30毫米，锁定板宽和板高。",
+    "response": "{\"kind\":\"led\",\"supply_v\":5,\"current_ma\":5,\"width_mm\":40,\"height_mm\":30,\"locked\":[\"width_mm\",\"height_mm\"]}",
+    "usage": {
+      "completion_tokens": 36,
+      "prompt_tokens": 392,
+      "total_tokens": 428,
+      "prompt_tokens_details": {
+        "cached_tokens": 358
+      }
+    },
+    "elapsed_ms": 1531,
+    "live": true
+  },
+  "status": "passed",
+  "steps": [
+    {
+      "stage": "schematic-check",
+      "attempt": 1,
+      "passed": true,
+      "violations": []
+    }
+  ],
+  "projectName": "WishEDA led 1796897504673",
+  "nativeDir": "${EDA_PROJECT_ROOT}\\WishEDA led 1796897504673",
+  "projectFile": "${WORKSPACE}\\out\\app\\projects\\board-1796897501806-bf7d65\\revisions\\0001-1796897503341\\native\\WishEDA led 1796897504673.eprj3",
+  "schematic": {
+    "projectId": "7905a2bb40a9f92c6032ae7001d1d691cd8aebe00600462f92387adee25ada53",
+    "identity": {
+      "projectId": "7905a2bb40a9f92c6032ae7001d1d691cd8aebe00600462f92387adee25ada53",
+      "schematicName": "Schematic1",
+      "pageName": "P1"
+    },
+    "records": [
+      {
+        "ref": "J1",
+        "primitiveId": "06faf5d1325539d5",
+        "designator": "J1",
+        "x": 220,
+        "y": 400,
+        "rotation": 0,
+        "mirror": false,
+        "subPartName": "210S-1*2P L=11.6MMGold-plated black.1",
+        "properties": {
+          "Symbol": "4f987730eac720ec",
+          "Device": "3dcc88ddf2928bdc",
+          "Footprint": "88722309e3464c99",
+          "Designator": "J1",
+          "Name": "",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Unique ID": "",
+          "LCSC Part Name": "1x2P 间距:2.54mm 方针 直插",
+          "Supplier Part": "C124375",
+          "Manufacturer": "Ckmtw(灿科盟)",
+          "Manufacturer Part": "B-2100S02P-A110",
+          "Supplier Footprint": "插件,P=2.54mm",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/B-2100S02P-A110/125650.html",
+          "Supplier": "LCSC",
+          "3D Model": "79b2e9f2d70a4d68a1b7098f27c6d4c5",
+          "3D Model Title": "HDR-M-2.54_1x2",
+          "3D Model Transform": "200,100,0,0,0,0,0,0,-118.11",
+          "Pin Structure": "1x2P",
+          "Pitch": "2.54mm",
+          "Row Spacing": "-",
+          "Circluar Pins/Square Pins": "方针",
+          "Mounting Type": "直插",
+          "Number of Rows": "单排",
+          "Number of Pins": "2P",
+          "Current Rating": "3A",
+          "Voltage Rating (Max)": "250V",
+          "Length of Mating Pin": "6mm",
+          "Insulation Height": "2.54mm",
+          "Length of End Connection Pin": "3mm",
+          "Contact Material": "黄铜",
+          "Contact Plating": "金",
+          "Operating Temperature": "-40℃~+105℃",
+          "Color": "黑色",
+          "Description": "插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.54mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;颜色:黑色;"
+        },
+        "pins": [
+          {
+            "pinId": "06faf5d1325539d5-e5",
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 200,
+            "y": 405
+          },
+          {
+            "pinId": "06faf5d1325539d5-e9",
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 200,
+            "y": 395
+          }
+        ],
+        "selectedPart": {
+          "name": "B-2100S02P-A110",
+          "supplierId": "C124375",
+          "description": "插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.54mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;颜色:黑色;",
+          "datasheet": "https://item.szlcsc.com/datasheet/B-2100S02P-A110/125650.html",
+          "footprint": "HDR-TH_2P-P2.54-V-M-1"
+        }
+      },
+      {
+        "ref": "R1",
+        "primitiveId": "2624f3c1809afac4",
+        "designator": "R1",
+        "x": 480,
+        "y": 400,
+        "rotation": 0,
+        "mirror": false,
+        "subPartName": "0603WAF7500T5E.1",
+        "properties": {
+          "Symbol": "9d149d841592bb2f",
+          "Device": "3b513cc8058a81f6",
+          "Footprint": "af84d11437d37815",
+          "Designator": "R1",
+          "Name": "",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Unique ID": "",
+          "LCSC Part Name": "750Ω ±1% 100mW 厚膜电阻",
+          "Supplier Part": "C23241",
+          "Manufacturer": "UNI-ROYAL(厚声)",
+          "Manufacturer Part": "0603WAF7500T5E",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF7500T5E/23968.html",
+          "Supplier": "LCSC",
+          "3D Model": "fc143cca1e79419f9cd78b61e9279f08",
+          "3D Model Title": "R0603",
+          "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+          "Type": "厚膜电阻",
+          "Value": "750Ω",
+          "Tolerance": "±1%",
+          "Power(Watts)": "100mW",
+          "Voltage-Supply(Max)": "75V",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Operating Temperature": "-55℃~+155℃",
+          "Description": "电阻类型:厚膜电阻;阻值:750Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;"
+        },
+        "pins": [
+          {
+            "pinId": "2624f3c1809afac4-e3",
+            "pinNumber": "2",
+            "pinName": "2",
+            "x": 500,
+            "y": 400
+          },
+          {
+            "pinId": "2624f3c1809afac4-e7",
+            "pinNumber": "1",
+            "pinName": "1",
+            "x": 460,
+            "y": 400
+          }
+        ],
+        "selectedPart": {
+          "name": "0603WAF7500T5E",
+          "supplierId": "C23241",
+          "description": "电阻类型:厚膜电阻;阻值:750Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "datasheet": "https://item.szlcsc.com/datasheet/0603WAF7500T5E/23968.html"
+        }
+      },
+      {
+        "ref": "D1",
+        "primitiveId": "78a7d6dc8fddab27",
+        "designator": "D1",
+        "x": 740,
+        "y": 400,
+        "rotation": 0,
+        "mirror": false,
+        "subPartName": "KT-0603R.1",
+        "properties": {
+          "Symbol": "b1dc5b9de709be66",
+          "Device": "f9889a15c7f77542",
+          "Footprint": "8ed51df29ee0f9a1",
+          "Designator": "D1",
+          "Name": "",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Unique ID": "",
+          "LCSC Part Name": "0603 红灯 高亮",
+          "Supplier Part": "C2286",
+          "Manufacturer": "KENTO",
+          "Manufacturer Part": "KT-0603R",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Basic Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/KT-0603R/2659.html",
+          "Supplier": "LCSC",
+          "3D Model": "866a33bb88064d05820867a448e6f5fc",
+          "3D Model Title": "LED0603_L1.6-W0.8-H0.6",
+          "3D Model Transform": "63.7794,31.496,0,0,0,0,-4.528,0,0",
+          "Lamp Holder Type": "1.6mmx0.8mm方形灯头",
+          "Illumination Color": "红色",
+          "Voltage - Forward(Vf)": "1.8V~2.4V",
+          "Power(Watts)": "40mW",
+          "Forward Current": "20mA",
+          "Wavelength - Dominant": "615nm~630nm",
+          "Peak Wavelength": "645nm",
+          "Diode Configuration": "独立二极管",
+          "Lens Color": "无色透明透镜",
+          "Color Temperature": "-",
+          "Luminous Intensity": "300mcd",
+          "Viewing Angle": "120°",
+          "Mounting Style": "-",
+          "Operating Temperature": "-40℃~+85℃",
+          "Description": "灯头类型:1.6mmx0.8mm方形灯头;发光颜色:红色;正向压降(Vf):1.8V~2.4V;功率:40mW;正向电流:20mA;波长:615nm~630nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:300mcd;发光角度:120°;载带方式:-;工作温度:-40℃~+85℃;"
+        },
+        "pins": [
+          {
+            "pinId": "78a7d6dc8fddab27-e5",
+            "pinNumber": "2",
+            "pinName": "K",
+            "x": 720,
+            "y": 400
+          },
+          {
+            "pinId": "78a7d6dc8fddab27-e11",
+            "pinNumber": "1",
+            "pinName": "A",
+            "x": 760,
+            "y": 400
+          }
+        ],
+        "selectedPart": {
+          "name": "KT-0603R",
+          "supplierId": "C2286",
+          "description": "灯头类型:1.6mmx0.8mm方形灯头;发光颜色:红色;正向压降(Vf):1.8V~2.4V;功率:40mW;正向电流:20mA;波长:615nm~630nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:300mcd;发光角度:120°;载带方式:-;工作温度:-40℃~+85℃;",
+          "datasheet": "https://item.szlcsc.com/datasheet/KT-0603R/2659.html",
+          "footprint": "LED-SMD_L1.6-W0.8-R-RD"
+        }
+      }
+    ]
+  },
+  "schematicCheck": {
+    "passed": true,
+    "violations": [],
+    "files": [
+      {
+        "name": "schematic.png",
+        "size": 276736
+      },
+      {
+        "name": "netlist.net",
+        "size": 4509
+      },
+      {
+        "name": "bom.csv",
+        "size": 638
+      }
+    ]
+  },
+  "netlistValidation": {
+    "passed": true,
+    "pin_count": 6
+  },
+  "pcb": {
+    "placed": [
+      {
+        "ref": "D1",
+        "id": "166fbed702b00800",
+        "x": 1062.992125984252,
+        "y": -472.4409448818898,
+        "rotation": 0,
+        "pads": [
+          {
+            "x": 1033.5,
+            "y": -472.4,
+            "net": "GND",
+            "number": "2"
+          },
+          {
+            "x": 1092.5,
+            "y": -472.4,
+            "net": "LED_A",
+            "number": "1"
+          }
+        ]
+      },
+      {
+        "ref": "J1",
+        "id": "f9e3c45d684bd1bb",
+        "x": 236.2204724409449,
+        "y": -590.5511811023622,
+        "rotation": 0,
+        "pads": [
+          {
+            "x": 286.2,
+            "y": -590.6,
+            "net": "GND",
+            "number": "2"
+          },
+          {
+            "x": 186.2,
+            "y": -590.6,
+            "net": "VIN",
+            "number": "1"
+          }
+        ]
+      },
+      {
+        "ref": "R1",
+        "id": "bc1477aec72f6d83",
+        "x": 669.2913385826772,
+        "y": -472.4409448818898,
+        "rotation": 0,
+        "pads": [
+          {
+            "x": 699,
+            "y": -472.4,
+            "net": "LED_A",
+            "number": "2"
+          },
+          {
+            "x": 639.6,
+            "y": -472.4,
+            "net": "VIN",
+            "number": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "pcbNetValidation": {
+    "passed": true,
+    "pin_count": 6
+  },
+  "routeStatus": {
+    "jobId": "autoroute-1",
+    "state": "completed",
+    "progress": 100
+  },
+  "pcbCheck": {
+    "drc": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "violations": [],
+      "checkedAt": 1796897528289,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "placed": [
+      {
+        "ref": "D1",
+        "id": "166fbed702b00800",
+        "x": 1062.992125984252,
+        "y": -472.4409448818898,
+        "rotation": 0
+      },
+      {
+        "ref": "J1",
+        "id": "f9e3c45d684bd1bb",
+        "x": 236.2204724409449,
+        "y": -590.5511811023622,
+        "rotation": 0
+      },
+      {
+        "ref": "R1",
+        "id": "bc1477aec72f6d83",
+        "x": 669.2913385826772,
+        "y": -472.4409448818898,
+        "rotation": 0
+      }
+    ]
+  },
+  "export": {
+    "drc": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "violations": [],
+      "checkedAt": 1796897530355,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "files": [
+      {
+        "name": "manufacturing.zip",
+        "size": 15148
+      },
+      {
+        "name": "pcb.png",
+        "size": 72989
+      },
+      {
+        "name": "project.epro2",
+        "size": 32224
+      }
+    ]
+  },
+  "manufacturingValidation": {
+    "passed": true,
+    "zip_sha256": "79fcc0dde465c636e3e5bfd804b4d145dbf99b17d26dc204cf3ae63df7357c28",
+    "outline": {
+      "width_mm": 40,
+      "height_mm": 30,
+      "points": 5
+    },
+    "files": [
+      {
+        "name": "Gerber_TopLayer.GTL",
+        "bytes": 1182,
+        "sha256": "580ae7606ad6ab6e6933f68a9e9892de5de882e0483560f2a9f47d1358251476"
+      },
+      {
+        "name": "Gerber_BottomLayer.GBL",
+        "bytes": 721,
+        "sha256": "f67d295d804dc76413334788ea5dc34a9dee562e66d30976e8fc2628543058fc"
+      },
+      {
+        "name": "Gerber_TopSilkscreenLayer.GTO",
+        "bytes": 2747,
+        "sha256": "5ca07cbb80673c63b9b2e9ffaf086f2a8a4753128493de57c8fc97a213f757de"
+      },
+      {
+        "name": "Gerber_BottomSilkscreenLayer.GBO",
+        "bytes": 630,
+        "sha256": "83cf93d113ce641c1695951bc3c83839b4ddaabd6d30f22387d0ed572e371799"
+      },
+      {
+        "name": "Gerber_TopSolderMaskLayer.GTS",
+        "bytes": 1192,
+        "sha256": "1d208d6267e62ca6f62bc2f493968a82001b18f874a7ef3f343b7930aaa8a0b0"
+      },
+      {
+        "name": "Gerber_BottomSolderMaskLayer.GBS",
+        "bytes": 983,
+        "sha256": "f0527c978d2843cfa655b2417d2e79a50537e27818983c81db9d3c0c24254bc3"
+      },
+      {
+        "name": "Gerber_TopPasteMaskLayer.GTP",
+        "bytes": 1402,
+        "sha256": "bc654a7f543a221fd5b47ffc896a4a97284a15ccebfee273eea200c8b322eb3b"
+      },
+      {
+        "name": "Gerber_BoardOutlineLayer.GKO",
+        "bytes": 749,
+        "sha256": "a0fc0e336920064f8a71107bc77338f078a7a4306bd987d92881f773ed28e292"
+      },
+      {
+        "name": "Gerber_DocumentLayer.GDL",
+        "bytes": 1127,
+        "sha256": "6fcf57c580417b5a5c2fbb2e3844f309386edb03d3bb4ded575b5e4b6dd7f92c"
+      },
+      {
+        "name": "Gerber_DrillDrawingLayer.GDD",
+        "bytes": 33826,
+        "sha256": "3adb9887312075115de096bc4b9ee58cd2dab02732a796c1b7588204e27e43ed"
+      },
+      {
+        "name": "Drill_PTH_Through.DRL",
+        "bytes": 220,
+        "sha256": "1ffe6263d5ce2c6840684ba4da98bc525779d93c25ca7c68a6ca319a6b4f59e4"
+      },
+      {
+        "name": "FlyingProbeTesting.json",
+        "bytes": 1261,
+        "sha256": "13430ecbe726d581f3ca4beac97b9fb866c24033663aeaa9c18b373fc98e8175"
+      },
+      {
+        "name": "PCB下单必读.txt",
+        "bytes": 94,
+        "sha256": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59"
+      }
+    ]
+  },
+  "originalProjectFile": "${EDA_PROJECT_ROOT}\\WishEDA led 1796897504673\\WishEDA led 1796897504673.eprj3",
+  "engineering": {
+    "supply_v": 5,
+    "assumptions": [
+      "供电容差按 ±5%，电阻容差按 ±1%；未进行瞬态、温升或实物验证。",
+      "器件规格来自 EDA 库及其数据表引用；最终制造前需核对实际购买器件。"
+    ],
+    "resistance_ohm": 750,
+    "max_current_ma": 4.646464646464647,
+    "nominal_current_ma": 3.8666666666666667,
+    "max_resistor_power_w": 0.016030303030303034,
+    "led_vf_range": [
+      1.8,
+      2.4
+    ],
+    "resistor_rating_w": 0.1
+  },
+  "finished_at": "2026-12-10T10:12:12.871Z"
+}

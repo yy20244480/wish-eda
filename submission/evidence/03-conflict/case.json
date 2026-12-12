@@ -1,0 +1,13 @@
+{
+  "name": "03-conflict",
+  "passed": true,
+  "job": {
+    "id": "36715c53-b6c5-44b1-8527-6001b062f4e7",
+    "projectId": "board-1796897501806-bf7d65",
+    "status": "failed",
+    "logs": [],
+    "started_at": "2026-12-10T10:12:45.485Z",
+    "error": "锁定约束冲突: width_mm",
+    "finished_at": "2026-12-10T10:12:46.336Z"
+  }
+}

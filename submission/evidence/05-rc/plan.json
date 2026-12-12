@@ -1,0 +1,109 @@
+{
+  "spec": {
+    "kind": "rc_lowpass",
+    "supply_v": 3.3,
+    "current_ma": 5,
+    "width_mm": 40,
+    "height_mm": 30,
+    "r_top_ohm": 1000,
+    "r_bottom_ohm": 1000,
+    "r_ohm": 1000,
+    "c_nf": 100,
+    "locked": [
+      "width_mm",
+      "height_mm"
+    ]
+  },
+  "components": [
+    {
+      "ref": "J1",
+      "supplierId": "C124375",
+      "sch": [
+        220,
+        400
+      ],
+      "pcb": [
+        6,
+        15
+      ],
+      "pinNets": {
+        "1": "IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "J2",
+      "supplierId": "C124375",
+      "sch": [
+        900,
+        400
+      ],
+      "pcb": [
+        29,
+        15
+      ],
+      "pinNets": {
+        "1": "OUT",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R1",
+      "partNumber": "0603WAF1001T5E",
+      "resistance_ohm": 1000,
+      "sch": [
+        460,
+        300
+      ],
+      "pcb": [
+        16,
+        10
+      ],
+      "pinNets": {
+        "1": "IN",
+        "2": "OUT"
+      }
+    },
+    {
+      "ref": "C1",
+      "supplierId": "C188621",
+      "sch": [
+        700,
+        550
+      ],
+      "pcb": [
+        23,
+        20
+      ],
+      "pinNets": {
+        "1": "OUT",
+        "2": "GND"
+      }
+    }
+  ],
+  "nets": {
+    "IN": [
+      "J1.1",
+      "R1.1"
+    ],
+    "GND": [
+      "J1.2",
+      "J2.2",
+      "C1.2"
+    ],
+    "OUT": [
+      "J2.1",
+      "R1.2",
+      "C1.1"
+    ]
+  },
+  "engineering": {
+    "supply_v": 3.3,
+    "assumptions": [
+      "供电容差按 ±5%，电阻容差按 ±1%；未进行瞬态、温升或实物验证。",
+      "器件规格来自 EDA 库及其数据表引用；最终制造前需核对实际购买器件。"
+    ],
+    "cutoff_hz": 1591.5494309189537,
+    "capacitance_nf": 100
+  }
+}

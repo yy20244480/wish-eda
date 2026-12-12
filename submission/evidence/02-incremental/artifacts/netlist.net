@@ -1,0 +1,258 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+J1
+FOOTPRINT
+HDR-TH_2P-P2.54-V-M-1
+PARTTYPE
+B-2100S02P-A110
+DESCRIPTION
+插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.54mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;颜色:黑色;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+B-2100S02P-A110
+PCB Layer
+Default
+Symbol
+210S-1*2P L=11.6MMGold-plated black
+Designator
+J1
+Description
+插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.54mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;颜色:黑色;
+Color
+黑色
+Operating Temperature
+-40℃~+105℃
+Contact Plating
+金
+Contact Material
+黄铜
+Length of End Connection Pin
+3mm
+Insulation Height
+2.54mm
+Length of Mating Pin
+6mm
+Voltage Rating (Max)
+250V
+Current Rating
+3A
+Number of Pins
+2P
+Number of Rows
+单排
+Mounting Type
+直插
+Circluar Pins/Square Pins
+方针
+Row Spacing
+-
+Pitch
+2.54mm
+Pin Structure
+1x2P
+3D Model Title
+HDR-M-2.54_1x2
+Supplier
+LCSC
+Datasheet
+https://item.szlcsc.com/datasheet/B-2100S02P-A110/125650.html
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+插件,P=2.54mm
+Manufacturer Part
+B-2100S02P-A110
+Manufacturer
+Ckmtw(灿科盟)
+Supplier Part
+C124375
+LCSC Part Name
+1x2P 间距:2.54mm 方针 直插
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Name
+B-2100S02P-A110
+Unique ID
+gge1
+
+*
+]
+[
+DESIGNATOR
+R1
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF3600T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:360Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0603WAF3600T5E
+PCB Layer
+Default
+Symbol
+0603WAF3600T5E
+Designator
+R1
+Description
+电阻类型:厚膜电阻;阻值:360Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Operating Temperature
+-55℃~+155℃
+Temperature Coefficient
+±100ppm/℃
+Voltage-Supply(Max)
+75V
+Power(Watts)
+100mW
+Tolerance
+±1%
+Value
+360Ω
+Type
+厚膜电阻
+3D Model Title
+R0603
+Supplier
+LCSC
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF3600T5E/25937.html
+JLCPCB Part Class
+Extended Part
+Supplier Footprint
+0603
+Manufacturer Part
+0603WAF3600T5E
+Manufacturer
+UNI-ROYAL(厚声)
+Supplier Part
+C25194
+LCSC Part Name
+厚膜电阻 360Ω ±1%
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Name
+360Ω
+Unique ID
+gge2
+
+*
+]
+[
+DESIGNATOR
+D1
+FOOTPRINT
+LED-SMD_L1.6-W0.8-R-RD
+PARTTYPE
+KT-0603R
+DESCRIPTION
+灯头类型:1.6mmx0.8mm方形灯头;发光颜色:红色;正向压降(Vf):1.8V~2.4V;功率:40mW;正向电流:20mA;波长:615nm~630nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:300mcd;发光角度:120°;载带方式:-;工作温度:-40℃~+85℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+KT-0603R
+PCB Layer
+Default
+Symbol
+KT-0603R
+Designator
+D1
+Description
+灯头类型:1.6mmx0.8mm方形灯头;发光颜色:红色;正向压降(Vf):1.8V~2.4V;功率:40mW;正向电流:20mA;波长:615nm~630nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:300mcd;发光角度:120°;载带方式:-;工作温度:-40℃~+85℃;
+Operating Temperature
+-40℃~+85℃
+Mounting Style
+-
+Viewing Angle
+120°
+Luminous Intensity
+300mcd
+Color Temperature
+-
+Lens Color
+无色透明透镜
+Diode Configuration
+独立二极管
+Peak Wavelength
+645nm
+Wavelength - Dominant
+615nm~630nm
+Forward Current
+20mA
+Power(Watts)
+40mW
+Voltage - Forward(Vf)
+1.8V~2.4V
+Illumination Color
+红色
+Lamp Holder Type
+1.6mmx0.8mm方形灯头
+3D Model Title
+LED0603_L1.6-W0.8-H0.6
+Supplier
+LCSC
+Datasheet
+https://item.szlcsc.com/datasheet/KT-0603R/2659.html
+JLCPCB Part Class
+Basic Part
+Supplier Footprint
+0603
+Manufacturer Part
+KT-0603R
+Manufacturer
+KENTO
+Supplier Part
+C2286
+LCSC Part Name
+0603 红灯 高亮
+Channel ID
+
+Group ID
+
+Reuse Block
+
+Name
+KT-0603R
+Unique ID
+gge3
+
+*
+]
+(
+VIN 
+J1-1 B-2100S02P-A110-1 Passive 
+R1-1 0603WAF3600T5E-1 Input   
+)
+(
+GND 
+J1-2 B-2100S02P-A110-2 Passive 
+D1-2 KT-0603R-K Passive 
+)
+(
+LED_A 
+R1-2 0603WAF3600T5E-2 Input   
+D1-1 KT-0603R-A Passive 
+)

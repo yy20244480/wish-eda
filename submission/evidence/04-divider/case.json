@@ -1,0 +1,66 @@
+{
+  "name": "04-divider",
+  "passed": true,
+  "job": {
+    "id": "9a1ef36e-1dbb-4b90-b0f3-504fd5879087",
+    "projectId": "board-1796897567639-881a5b",
+    "status": "passed",
+    "logs": [
+      {
+        "at": "2026-12-10T10:12:51.432Z",
+        "message": "创建原生工程"
+      },
+      {
+        "at": "2026-12-10T10:12:54.947Z",
+        "message": "schematic"
+      },
+      {
+        "at": "2026-12-10T10:12:58.742Z",
+        "message": "schematic-check"
+      },
+      {
+        "at": "2026-12-10T10:13:07.909Z",
+        "message": "pcb"
+      },
+      {
+        "at": "2026-12-10T10:13:12.161Z",
+        "message": "pcb-check"
+      },
+      {
+        "at": "2026-12-10T10:13:14.380Z",
+        "message": "route"
+      },
+      {
+        "at": "2026-12-10T10:13:16.443Z",
+        "message": "route-status"
+      },
+      {
+        "at": "2026-12-10T10:13:17.505Z",
+        "message": "pcb-check"
+      },
+      {
+        "at": "2026-12-10T10:13:20.343Z",
+        "message": "export"
+      }
+    ],
+    "started_at": "2026-12-10T10:12:47.639Z",
+    "result": {
+      "status": "passed",
+      "root": "${WORKSPACE}\\out\\app\\projects\\board-1796897567639-881a5b",
+      "revision": 1,
+      "revisionDir": "${WORKSPACE}\\out\\app\\projects\\board-1796897567639-881a5b\\revisions\\0001-1796897570117",
+      "projectFile": "${WORKSPACE}\\out\\app\\projects\\board-1796897567639-881a5b\\revisions\\0001-1796897570117\\native\\WishEDA divider 1796897571432.eprj3",
+      "model_live": true,
+      "engineering": {
+        "supply_v": 5,
+        "assumptions": [
+          "供电容差按 ±5%，电阻容差按 ±1%；未进行瞬态、温升或实物验证。",
+          "器件规格来自 EDA 库及其数据表引用；最终制造前需核对实际购买器件。"
+        ],
+        "unloaded_output_v": 2.5,
+        "max_resistor_power_w": 0.0007100837924701561
+      }
+    },
+    "finished_at": "2026-12-10T10:13:24.908Z"
+  }
+}

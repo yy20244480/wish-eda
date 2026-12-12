@@ -1,0 +1,66 @@
+{
+  "name": "05-rc",
+  "passed": true,
+  "job": {
+    "id": "90ad46e2-e27c-4486-91df-5fad4ee594d9",
+    "projectId": "board-1796897608321-9648ae",
+    "status": "passed",
+    "logs": [
+      {
+        "at": "2026-12-10T10:13:31.825Z",
+        "message": "创建原生工程"
+      },
+      {
+        "at": "2026-12-10T10:13:35.307Z",
+        "message": "schematic"
+      },
+      {
+        "at": "2026-12-10T10:13:39.147Z",
+        "message": "schematic-check"
+      },
+      {
+        "at": "2026-12-10T10:13:50.247Z",
+        "message": "pcb"
+      },
+      {
+        "at": "2026-12-10T10:13:54.677Z",
+        "message": "pcb-check"
+      },
+      {
+        "at": "2026-12-10T10:13:56.966Z",
+        "message": "route"
+      },
+      {
+        "at": "2026-12-10T10:13:59.000Z",
+        "message": "route-status"
+      },
+      {
+        "at": "2026-12-10T10:13:59.965Z",
+        "message": "pcb-check"
+      },
+      {
+        "at": "2026-12-10T10:14:02.829Z",
+        "message": "export"
+      }
+    ],
+    "started_at": "2026-12-10T10:13:28.321Z",
+    "result": {
+      "status": "passed",
+      "root": "${WORKSPACE}\\out\\app\\projects\\board-1796897608321-9648ae",
+      "revision": 1,
+      "revisionDir": "${WORKSPACE}\\out\\app\\projects\\board-1796897608321-9648ae\\revisions\\0001-1796897610517",
+      "projectFile": "${WORKSPACE}\\out\\app\\projects\\board-1796897608321-9648ae\\revisions\\0001-1796897610517\\native\\WishEDA rc_lowpass 1796897611825.eprj3",
+      "model_live": true,
+      "engineering": {
+        "supply_v": 3.3,
+        "assumptions": [
+          "供电容差按 ±5%，电阻容差按 ±1%；未进行瞬态、温升或实物验证。",
+          "器件规格来自 EDA 库及其数据表引用；最终制造前需核对实际购买器件。"
+        ],
+        "cutoff_hz": 1591.5494309189537,
+        "capacitance_nf": 100
+      }
+    },
+    "finished_at": "2026-12-10T10:14:07.437Z"
+  }
+}

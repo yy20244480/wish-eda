@@ -1,0 +1,96 @@
+{
+  "name": "WishEDA rc_lowpass 1796897611825",
+  "owner_uuid": "19ff7adb4b404c0989e2a2677b7264e0",
+  "creator_uuid": "19ff7adb4b404c0989e2a2677b7264e0",
+  "created_at": "2026-12-10 18:13:33",
+  "updated_at": "2026-12-10 18:13:33",
+  "modifier_uuid": "19ff7adb4b404c0989e2a2677b7264e0",
+  "content": "Wish EDA：通过模型与确定性执行器创建的本地硬件工程",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "e86291a2506d7055",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "8bb6a49cec3cc52e": {
+        "uuid": "8bb6a49cec3cc52e",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "0102ba4a87db201d": {
+        "uuid": "0102ba4a87db201d",
+        "name": "Schematic1",
+        "board": "8bb6a49cec3cc52e",
+        "source": "",
+        "version": "1796897633252",
+        "updateTime": 1796897633252
+      }
+    },
+    "sheets": {
+      "74acd1d514f347bd": {
+        "uuid": "74acd1d514f347bd",
+        "title": "P1",
+        "schematic_uuid": "0102ba4a87db201d",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796897629367",
+        "updateTime": 1796897629367
+      }
+    },
+    "pcbs": {
+      "808060fcd9039873": {
+        "uuid": "808060fcd9039873",
+        "title": "PCB1",
+        "board": "8bb6a49cec3cc52e",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796897640693",
+        "updateTime": 1796897640693
+      }
+    },
+    "panels": {
+      "3e8a504427269220": {
+        "uuid": "3e8a504427269220",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "19ff7adb4b404c0989e2a2677b7264e0"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "e86291a2506d7055",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

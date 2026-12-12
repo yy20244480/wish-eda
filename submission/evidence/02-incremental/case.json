@@ -1,0 +1,57 @@
+{
+  "name": "02-incremental",
+  "passed": true,
+  "job": {
+    "id": "7aa141cb-299a-4524-895a-5c0f8cd85993",
+    "projectId": "board-1796897501806-bf7d65",
+    "status": "passed",
+    "logs": [
+      {
+        "at": "2026-12-10T10:12:21.177Z",
+        "message": "schematic"
+      },
+      {
+        "at": "2026-12-10T10:12:26.536Z",
+        "message": "schematic-check"
+      },
+      {
+        "at": "2026-12-10T10:12:30.639Z",
+        "message": "pcb"
+      },
+      {
+        "at": "2026-12-10T10:12:34.936Z",
+        "message": "pcb-check"
+      },
+      {
+        "at": "2026-12-10T10:12:37.232Z",
+        "message": "export"
+      }
+    ],
+    "started_at": "2026-12-10T10:12:16.513Z",
+    "result": {
+      "status": "passed",
+      "root": "${WORKSPACE}\\out\\app\\projects\\board-1796897501806-bf7d65",
+      "revision": 2,
+      "revisionDir": "${WORKSPACE}\\out\\app\\projects\\board-1796897501806-bf7d65\\revisions\\0002-1796897537615",
+      "projectFile": "${WORKSPACE}\\out\\app\\projects\\board-1796897501806-bf7d65\\revisions\\0002-1796897537615\\native\\WishEDA led 1796897504673.eprj3",
+      "model_live": true,
+      "engineering": {
+        "supply_v": 3.3,
+        "assumptions": [
+          "供电容差按 ±5%，电阻容差按 ±1%；未进行瞬态、温升或实物验证。",
+          "器件规格来自 EDA 库及其数据表引用；最终制造前需核对实际购买器件。"
+        ],
+        "resistance_ohm": 360,
+        "max_current_ma": 4.671717171717171,
+        "nominal_current_ma": 3.3333333333333326,
+        "max_resistor_power_w": 0.007778409090909089,
+        "led_vf_range": [
+          1.8,
+          2.4
+        ],
+        "resistor_rating_w": 0.1
+      }
+    },
+    "finished_at": "2026-12-10T10:12:41.809Z"
+  }
+}

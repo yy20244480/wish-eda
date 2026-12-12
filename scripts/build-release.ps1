@@ -5,7 +5,7 @@ $destination = Join-Path $workspace ('out\release\Wish-EDA-' + (Get-Date -Format
 $resolvedParent = [IO.Path]::GetFullPath((Join-Path $workspace 'out\release'))
 if (-not ([IO.Path]::GetFullPath($destination)).StartsWith($resolvedParent + '\')) { throw 'Release path outside workspace' }
 New-Item -Path $destination -ItemType Directory -Force | Out-Null
-$files = @('README.md','ACCEPTANCE.md','SUBMISSION.md','DEVELOPMENT.md','THIRD_PARTY.md','LICENSE','package.json','.gitignore','start-wish-eda.cmd','setup-local-model.cmd')
+$files = @('README.md','ACCEPTANCE.md','SUBMISSION.md','DEVELOPMENT.md','THIRD_PARTY.md','LICENSE','package.json','.gitignore','.gitattributes','start-wish-eda.cmd','setup-local-model.cmd')
 foreach ($file in $files) { Copy-Item -LiteralPath $file -Destination $destination }
 foreach ($directory in @('src','web','test','docs','examples','submission')) { Copy-Item -LiteralPath $directory -Destination $destination -Recurse }
 New-Item -Path (Join-Path $destination 'config') -ItemType Directory -Force | Out-Null

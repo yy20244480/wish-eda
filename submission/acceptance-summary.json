@@ -1,0 +1,53 @@
+{
+  "recorded_at": "2026-12-10T10:14:11.465Z",
+  "prepared_at": "2026-12-12T11:27:21.471Z",
+  "model": "Qwen2.5-1.5B-Instruct Q4_K_M, llama.cpp b13132, alias wish-local",
+  "cases": [
+    {
+      "name": "01-led",
+      "passed": true,
+      "model_live": true,
+      "schematic_passed": true,
+      "pcb_passed": true,
+      "netlist_verified": true,
+      "pcb_nets_verified": true,
+      "manufacturing_verified": true
+    },
+    {
+      "name": "02-incremental",
+      "passed": true,
+      "model_live": true,
+      "schematic_passed": true,
+      "pcb_passed": true,
+      "netlist_verified": true,
+      "pcb_nets_verified": true,
+      "manufacturing_verified": true
+    },
+    {
+      "name": "03-conflict",
+      "passed": true,
+      "expected_rejection": true,
+      "reason": "锁定约束冲突: width_mm"
+    },
+    {
+      "name": "04-divider",
+      "passed": true,
+      "model_live": true,
+      "schematic_passed": true,
+      "pcb_passed": true,
+      "netlist_verified": true,
+      "pcb_nets_verified": true,
+      "manufacturing_verified": true
+    },
+    {
+      "name": "05-rc",
+      "passed": true,
+      "model_live": true,
+      "schematic_passed": true,
+      "pcb_passed": true,
+      "netlist_verified": true,
+      "pcb_nets_verified": true,
+      "manufacturing_verified": true
+    }
+  ]
+}

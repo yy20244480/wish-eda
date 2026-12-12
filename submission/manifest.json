@@ -1,0 +1,285 @@
+{
+  "created_at": "2026-12-12T11:27:21.624Z",
+  "files": {
+    "acceptance-summary.json": {
+      "bytes": 1324,
+      "sha256": "f4df29fa7a16fa078fa5bbfa6dd20785457d2e4cddc73fefec6c9b8962c6875f"
+    },
+    "evidence/01-led/artifacts/bom.csv": {
+      "bytes": 638,
+      "sha256": "9b361e57509094a03c99777f9ffb5458435c0fa286054458d6de7bb83de598db"
+    },
+    "evidence/01-led/artifacts/manufacturing.zip": {
+      "bytes": 15148,
+      "sha256": "79fcc0dde465c636e3e5bfd804b4d145dbf99b17d26dc204cf3ae63df7357c28"
+    },
+    "evidence/01-led/artifacts/netlist.net": {
+      "bytes": 4509,
+      "sha256": "fcd7e805c2dd9b7d8ca64a7cbf48993dcf78641d099f7e4bb869565df32654b4"
+    },
+    "evidence/01-led/artifacts/pcb.png": {
+      "bytes": 72989,
+      "sha256": "deb90f59b7ce506dfd94940e65d2a5171c6681ff4e3ad408256d63e5116eaa83"
+    },
+    "evidence/01-led/artifacts/project.epro2": {
+      "bytes": 32224,
+      "sha256": "1bd2ef9eb3237125e3b0bedce6322806c396f513d3c3df2ac2d6cc2f899117b4"
+    },
+    "evidence/01-led/artifacts/schematic.png": {
+      "bytes": 276736,
+      "sha256": "a29f381b9fb6d47d26e8f2392659a63d253b8b7fa73e115ef2bfa22a0251e92e"
+    },
+    "evidence/01-led/case.json": {
+      "bytes": 2130,
+      "sha256": "c8d75f51804968a904a60ba88e107fb79553415c6b67baf258faaefd6b5d7eba"
+    },
+    "evidence/01-led/native/eprj3-intro.md": {
+      "bytes": 5976,
+      "sha256": "aa51d38bb0c3cc0fe8270da65b63f16a3ee905c601212724ddbd289d5e06529b"
+    },
+    "evidence/01-led/native/panel/Panel1.epan2": {
+      "bytes": 255,
+      "sha256": "b272c175ae1f8017fa6263581a779fdaadfebea2c8b26de0f53cf53e313eeba6"
+    },
+    "evidence/01-led/native/pcb/PCB1.epcb2": {
+      "bytes": 115555,
+      "sha256": "7c893722d75a1a0327a14afcf964968b153541626c8423678af192b86505e965"
+    },
+    "evidence/01-led/native/sch/Schematic1/P1.esch2": {
+      "bytes": 201039,
+      "sha256": "366fc3c611bf0a8b742f959154af0734d93324e8d09337269fca6960b10cf1cd"
+    },
+    "evidence/01-led/native/sch/Schematic1/Schematic1.ecfg": {
+      "bytes": 860,
+      "sha256": "442308eb8446fc17595a38e9aab3693f56ec484a7e4910bc10a319d09357ec80"
+    },
+    "evidence/01-led/native/WishEDA led 1796897504673.eprj3": {
+      "bytes": 2530,
+      "sha256": "762dc6500d81d376401b26c908745751197fe2d3db616db304eab78fa38a2850"
+    },
+    "evidence/01-led/plan.json": {
+      "bytes": 1674,
+      "sha256": "333b9e45805b3d87a6a3e0083fcf25971975f2366f40654254d0e3ba203a0995"
+    },
+    "evidence/01-led/report.json": {
+      "bytes": 17250,
+      "sha256": "fc1a1c9ad896a5971162b883ffde51f043b6c93416fbbaf003df314d3e620ccc"
+    },
+    "evidence/01-led/workbench.png": {
+      "bytes": 365067,
+      "sha256": "c7c28f4b364a2bf6f8fdbdfacddcf301d0e8d8cbd8dab9d40002518f0062dcd8"
+    },
+    "evidence/02-incremental/artifacts/bom.csv": {
+      "bytes": 638,
+      "sha256": "df0d1901796498033ad14d8cdbcfcc9b179704c77f4742fb4a57376757dcc468"
+    },
+    "evidence/02-incremental/artifacts/manufacturing.zip": {
+      "bytes": 15141,
+      "sha256": "6fb713af208ca771f887864780fb33236bde76c074f0b80417fc6eb0d56fb955"
+    },
+    "evidence/02-incremental/artifacts/netlist.net": {
+      "bytes": 4503,
+      "sha256": "88502fde067f5b8b7709897b3b19570227c8bc397cb80686973efbac5ee561a6"
+    },
+    "evidence/02-incremental/artifacts/pcb.png": {
+      "bytes": 72907,
+      "sha256": "84bc9f659fc845af7af0691ce58f6360d033ba01e061fba336a018d41cc651a7"
+    },
+    "evidence/02-incremental/artifacts/project.epro2": {
+      "bytes": 33393,
+      "sha256": "2628a744a5b1c7cdb84583b98cd2c2e464821d6c07256a636952e517d6986a4a"
+    },
+    "evidence/02-incremental/artifacts/schematic.png": {
+      "bytes": 276731,
+      "sha256": "1c06519eb9267e2bb3496635f0a38774e21389c3d91430e3105f00842e3b6405"
+    },
+    "evidence/02-incremental/case.json": {
+      "bytes": 1772,
+      "sha256": "a9519c0f255e8e7bd58dd54107b8025cf495a5fece5c739930d114fc93df8404"
+    },
+    "evidence/02-incremental/native/eprj3-intro.md": {
+      "bytes": 5976,
+      "sha256": "aa51d38bb0c3cc0fe8270da65b63f16a3ee905c601212724ddbd289d5e06529b"
+    },
+    "evidence/02-incremental/native/panel/Panel1.epan2": {
+      "bytes": 255,
+      "sha256": "b272c175ae1f8017fa6263581a779fdaadfebea2c8b26de0f53cf53e313eeba6"
+    },
+    "evidence/02-incremental/native/pcb/PCB1.epcb2": {
+      "bytes": 122800,
+      "sha256": "09cf9425bb080776341a1bc848cb89ac23996e19f13e48d42c52543756a91fa1"
+    },
+    "evidence/02-incremental/native/sch/Schematic1/P1.esch2": {
+      "bytes": 209349,
+      "sha256": "a5a99c19af4c4b4a728d26c915bda89c3728d3b14a5adc2bd337291872ef3365"
+    },
+    "evidence/02-incremental/native/sch/Schematic1/Schematic1.ecfg": {
+      "bytes": 860,
+      "sha256": "442308eb8446fc17595a38e9aab3693f56ec484a7e4910bc10a319d09357ec80"
+    },
+    "evidence/02-incremental/native/WishEDA led 1796897504673.eprj3": {
+      "bytes": 2530,
+      "sha256": "8bc310c1cb8f8ce6b4545bd948cbd2eec99b5576070b7cc58c38be15ef52eff4"
+    },
+    "evidence/02-incremental/plan.json": {
+      "bytes": 1678,
+      "sha256": "cae07e9ac778e602bf3b909bc7a346f3649bdc24ed3719547fd0fa81d39c6a6e"
+    },
+    "evidence/02-incremental/report.json": {
+      "bytes": 17111,
+      "sha256": "2a30f7fbbc1aa0f35085c710807c7479afe889bb3b544848c8ed8e6ddb7124e7"
+    },
+    "evidence/02-incremental/workbench.png": {
+      "bytes": 360858,
+      "sha256": "02907f60ace804d73fd9275727b92f798ddb0735e9f3959aa13dadfc93499f07"
+    },
+    "evidence/03-conflict/case.json": {
+      "bytes": 335,
+      "sha256": "2794bb96b0128c039826e86ae96ff9b5827fc26a400fd34d16ef14de7e434f48"
+    },
+    "evidence/03-conflict/workbench.png": {
+      "bytes": 355130,
+      "sha256": "3961dac224bf1d5ac7cce9182234923727b4040450c6279ba08458a0caf27c7f"
+    },
+    "evidence/04-divider/artifacts/bom.csv": {
+      "bytes": 518,
+      "sha256": "95021a5ab59f3fa859deb11e539e1384f2d2dd3bb3641e2313bfbb8039122d1b"
+    },
+    "evidence/04-divider/artifacts/manufacturing.zip": {
+      "bytes": 14739,
+      "sha256": "fb910653ef13381b440eb48d8d9189f0444322e5e2846f911f67715c1940627b"
+    },
+    "evidence/04-divider/artifacts/netlist.net": {
+      "bytes": 5666,
+      "sha256": "956de56d7f9197918cdb2f466102acb564327d2a02ce4c0a020d727ad6b97a21"
+    },
+    "evidence/04-divider/artifacts/pcb.png": {
+      "bytes": 80029,
+      "sha256": "7e3ee7c632603776d8ac740a0c8e49196c592ca18ce38efbb2f3532601904202"
+    },
+    "evidence/04-divider/artifacts/project.epro2": {
+      "bytes": 28689,
+      "sha256": "ca295e985bbc908e842fa877a5a51e4a1a69c826a4d60a2f774aaaf2482f8b8c"
+    },
+    "evidence/04-divider/artifacts/schematic.png": {
+      "bytes": 280375,
+      "sha256": "14c321889f4d31c06084e46dfbc6cd16f2f1d1b588c7b97ae225ad0390ab615d"
+    },
+    "evidence/04-divider/case.json": {
+      "bytes": 1947,
+      "sha256": "39b58b1d3905e451f084e151c59a84f6fffe912e10f9af2bebf8e1aaa421baea"
+    },
+    "evidence/04-divider/native/eprj3-intro.md": {
+      "bytes": 5976,
+      "sha256": "aa51d38bb0c3cc0fe8270da65b63f16a3ee905c601212724ddbd289d5e06529b"
+    },
+    "evidence/04-divider/native/panel/Panel1.epan2": {
+      "bytes": 255,
+      "sha256": "61607c28bbbebf6c740281d6a4875980739e6f1de4653ad5b879821b1bebed49"
+    },
+    "evidence/04-divider/native/pcb/PCB1.epcb2": {
+      "bytes": 78531,
+      "sha256": "ead632474ae9375a68fb99787c2aeccda2d2c603c224c18c639e78151dad856f"
+    },
+    "evidence/04-divider/native/sch/Schematic1/P1.esch2": {
+      "bytes": 175921,
+      "sha256": "9d749b4b1b75db25b06ddfb87a0fa17fe8155bc47f43fcd38dd2527b24cccfb6"
+    },
+    "evidence/04-divider/native/sch/Schematic1/Schematic1.ecfg": {
+      "bytes": 860,
+      "sha256": "09f2d7a8815fe7b45b55ddf329a128c77db17b9b6ee0c4310a604d5bed784cc2"
+    },
+    "evidence/04-divider/native/WishEDA divider 1796897571432.eprj3": {
+      "bytes": 2534,
+      "sha256": "af0a492d2052f7b93be634dbeacaa576f6e37ae1a145b279e5d0fc7a07926a3f"
+    },
+    "evidence/04-divider/plan.json": {
+      "bytes": 1805,
+      "sha256": "93511ea72d7d95b3a51fb792fa979d776a9c2318fc707b8292062eaf08c8e05b"
+    },
+    "evidence/04-divider/report.json": {
+      "bytes": 19940,
+      "sha256": "f0fe8c32a859a1efad805bb3c0d7c9ef1929bf17198601aa25258d77e25d495a"
+    },
+    "evidence/04-divider/workbench.png": {
+      "bytes": 375092,
+      "sha256": "1a99eda86e8f65af5804f1b0cc9f7d2b81b01c8f4fcc3cf2d79feb097e12ae54"
+    },
+    "evidence/05-rc/artifacts/bom.csv": {
+      "bytes": 634,
+      "sha256": "9ab2f8c86a127d4496790d20176d4b3391ad3d11028841d65ca47e1ce4c308bc"
+    },
+    "evidence/05-rc/artifacts/manufacturing.zip": {
+      "bytes": 14799,
+      "sha256": "650f088544437488344777198cd969b34a4a980649249c5bb28c31543ab09d87"
+    },
+    "evidence/05-rc/artifacts/netlist.net": {
+      "bytes": 5558,
+      "sha256": "e15e8293c1e1543c3fc469f0fb706831d21972d45def3716875975a1a7c62fac"
+    },
+    "evidence/05-rc/artifacts/pcb.png": {
+      "bytes": 79780,
+      "sha256": "1b1e103e191e208ddb3956ede06259b1129ecaf8a8f693005c33ddb3243e7c59"
+    },
+    "evidence/05-rc/artifacts/project.epro2": {
+      "bytes": 30493,
+      "sha256": "b58f5104b07f8e44ce1e26f36400e3e0248c9dc6fec4439f6ae238396d86030f"
+    },
+    "evidence/05-rc/artifacts/schematic.png": {
+      "bytes": 280662,
+      "sha256": "f3a7bb143704eb1adc895738be74cc922bf35f0d963519cecfe6e835aacbac7b"
+    },
+    "evidence/05-rc/case.json": {
+      "bytes": 1930,
+      "sha256": "59e1c03ff1ed461514764f31faac3849c9f512db69882a8ac3f66279530ebd98"
+    },
+    "evidence/05-rc/native/eprj3-intro.md": {
+      "bytes": 5976,
+      "sha256": "aa51d38bb0c3cc0fe8270da65b63f16a3ee905c601212724ddbd289d5e06529b"
+    },
+    "evidence/05-rc/native/panel/Panel1.epan2": {
+      "bytes": 255,
+      "sha256": "67f214d4b2f057a07dddb410658498398f7c33714d9896a991d7a979123172dd"
+    },
+    "evidence/05-rc/native/pcb/PCB1.epcb2": {
+      "bytes": 97209,
+      "sha256": "2a45fe978c30c5a88c79fea299aaa4387e60af74200d388288dd328a94326e02"
+    },
+    "evidence/05-rc/native/sch/Schematic1/P1.esch2": {
+      "bytes": 193407,
+      "sha256": "8d4fac916e5a4506233d79914eff6beac39da216e55f47ee6bb09e2d07a2a480"
+    },
+    "evidence/05-rc/native/sch/Schematic1/Schematic1.ecfg": {
+      "bytes": 860,
+      "sha256": "c1177848d1ba76f0b61b4384f7c0b289fb799a0bb14a1886f9fd8dfd9e82d31b"
+    },
+    "evidence/05-rc/native/WishEDA rc_lowpass 1796897611825.eprj3": {
+      "bytes": 2537,
+      "sha256": "42696e63adba49888cf6cc6f6a9fbcb6d76e9d6f81936f21dd1f4dd545bcd3c2"
+    },
+    "evidence/05-rc/plan.json": {
+      "bytes": 1750,
+      "sha256": "7f559c14148486a819c9199d23050631ac5367b44a61e1b82b9feb1a254527c5"
+    },
+    "evidence/05-rc/report.json": {
+      "bytes": 19853,
+      "sha256": "b1c247ddcd86787d197808e405292ba9fe8b328168cd0913b8d5184fec153b71"
+    },
+    "evidence/05-rc/workbench.png": {
+      "bytes": 375943,
+      "sha256": "4611356795d6dec798e945c9e6f527140c148750be26d5a0c8ac348db0b5a549"
+    },
+    "video/Wish-EDA-demo-2x.mp4": {
+      "bytes": 4426702,
+      "sha256": "b33a6fafa5d1d3c0a4e2035bb5aa634e97a4e13cedbfe7ed6076455529569ae6"
+    },
+    "video/Wish-EDA-demo-2x.mp4.json": {
+      "bytes": 202,
+      "sha256": "44b64fbd2fe54f13fd52ff733ab3dd3ccd5fa2fdc686f1c316427be60c4d4a92"
+    },
+    "video/Wish-EDA-demo.webm": {
+      "bytes": 19714647,
+      "sha256": "1fb84d348ec47365c91d878eb188d0fc371171a230579b1bf02616f96d3e5d15"
+    }
+  }
+}
