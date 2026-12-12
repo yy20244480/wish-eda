@@ -2,6 +2,8 @@
 
 项目：Wish EDA：支持约束保留与增量改版的硬件开发 Agent。
 
+参赛话题：#嘉立创EDA AI生态热身赛
+
 赛道：AI Agent。作品形态：本地工作台 + CLI + 受约束工程工作流。
 
 公开源码：https://github.com/yy20244480/wish-eda
