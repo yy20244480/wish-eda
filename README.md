@@ -15,7 +15,9 @@
 - 5V → 3.3V 增量改版，以及锁定板宽变更的安全拒绝；原版本保留。
 - 浏览器操作的五个实际验收场景已录制，三个电路族均使用了真实模型及真实 EDA。
 
-验收表见 [ACCEPTANCE.md](ACCEPTANCE.md)，当前可提交材料见 [SUBMISSION.md](SUBMISSION.md)。公开 GitHub 仓库及赛事页面上传还需要参赛者账号授权。
+验收表见 [ACCEPTANCE.md](ACCEPTANCE.md)，当前可提交材料见 [SUBMISSION.md](SUBMISSION.md)。
+
+公开仓库：[yy20244480/wish-eda](https://github.com/yy20244480/wish-eda)。提交包和视频见 [v0.2.0 预览版发布页](https://github.com/yy20244480/wish-eda/releases/tag/v0.2.0)。赛事页面的最终提交仍需在参赛者账号中完成。
 
 ## 快速开始
 
@@ -28,6 +30,13 @@
 5. 在工程下拉框中选择已有工程，输入追加需求，再点击“执行增量改版”。
 
 本机模型和运行时已经准备好，可直接启动工作台。若 CLI 不在 PATH，可在启动前设置 `JLCEDA_CLI` 为客户端可执行文件的完整路径。
+
+其他电脑可下载发布包解压，或先克隆源码：
+
+```powershell
+git clone https://github.com/yy20244480/wish-eda.git
+cd wish-eda
+```
 
 ```powershell
 $env:JLCEDA_CLI = 'D:\嘉立创EDA\lceda-pro\lceda-pro.exe'
